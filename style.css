@@ -1,0 +1,13 @@
+input {
+    width: 220px;
+    padding: 10px;
+    outline: none;
+    border: none;
+    background-color: cadetblue;
+    color: #fff;
+    font-size: 15px;
+    margin: 15px;
+}
+
+button{width: 120px;border: none;margin-left: 50px;padding: 20px;font-size: 15px;cursor: pointer;background-color: rgb(105, 105, 147);color: #fff;transition: .8s;}
+button:hover{background-color: rgb(46, 46, 168);}

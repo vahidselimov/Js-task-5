@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" placeholder="ili daxil edin" id="a">
+    <button onclick="year()">Click Me</button>
+    <h1 id="txt"></h1>
+    <script>
+        function year() {
+            const a=Number(document.getElementById('a').value)
+            let txt=document.getElementById('txt')
+            txt.innerHTML=`${(a%4==0 && a%100!=0) || a%400==0 ?"uzun il":"uzun il deyil"}`
+        }
+    </script>
+</body>
+</html>

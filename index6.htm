@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="number" id="yas">
+    <h1 id="txt"></h1>
+    <button onclick="bilet()">On Click</button>
+    <script>
+        function bilet() {
+            const yas = Number(document.getElementById('yas').value)
+            let txt = document.getElementById('txt')
+            txt.innerHTML = `${yas <= 0 || yas > 135 ? "<p style='color:red'>duzgun yasi daxil edin bu yaslarda adam olmur</p>" : yas < 12 ? "Biletin qiymeti 5 manatdir" : yas > 65 ? "Biletiniz 7 manatdir" : "Biletiniz 10 manatdir"}`
+        }
+    </script>
+</body>
+
+</html>

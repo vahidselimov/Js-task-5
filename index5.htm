@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+   <input type="number" id="a" placeholder="a ededi"> 
+   <br>
+   <input type="number" id="b" placeholder="b ededi"> 
+   <br>
+   <input type="number" id="c" placeholder="c ededi">
+   <br>
+   <h1 id="txt"></h1>
+    <button onclick="muq()">On Click</button>
+    <script>
+        function muq() {
+            const a=Number(document.getElementById('a').value)
+            const b=Number(document.getElementById('b').value)
+            const c=Number(document.getElementById('c').value)
+            let txt=document.getElementById('txt')
+            txt.innerHTML=`${a<0 || b<0 || c<0?"menfi eded daxil etmek olmaz": a<b && a<c?"a kicikdir":a>b&&c>b?"b kicikdir":a<b&&c<a?"c kicikdir":"ededler beraberdir"}`
+        }
+    </script>
+</body>
+</html

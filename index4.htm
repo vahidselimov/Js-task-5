@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body> 
+    <input type="number" id="point">
+    <button onclick="Gradiet()">On Click</button>
+    <h1 id="Netice"></h1>
+    <script>
+        function Gradiet() {
+            
+                const point=Number(document.getElementById('point').value)
+                let Netice=document.getElementById('Netice')
+                Netice.innerHTML=`${ point>100 || point<0 ?"<p style='color:red;'>Duzgun reqem daxil edin max=100 min=0 ola biler</p>" : point>=91?"A":point>=81?"B":point>=71?"C":"F"}`
+            
+        }
+    </script>
+</body>
+</html>

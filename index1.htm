@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" placeholder="ededi daxil edin" id="num">
+    <button onclick="bol()">On Click</button>
+<h1 id="txt"></h1>
+    <script>
+      
+        let txt=document.getElementById('txt')
+        function bol() {
+              let num=Number(document.getElementById('num').value)
+            txt.innerHTML=`${num%3==0 && num%5==0?"FizzBuzz":num%3==0?"Fizz": num%5==0?"Buzz":"none"}`
+        }
+
+    </script>
+</body>
+</html>
